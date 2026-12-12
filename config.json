@@ -1,0 +1,62 @@
+{
+  "symbol": "AAPL",
+  "fast": 20,
+  "slow": 50,
+  "qty": 1,
+  "backtest_days": 730,
+  "starting_cash": 10000,
+  "commission": 0.0,
+  "slippage_bps": 5,
+  "strategies": [
+    {
+      "id": "aapl-20-50",
+      "symbol": "AAPL",
+      "fast": 20,
+      "slow": 50,
+      "qty": 1
+    },
+    {
+      "id": "msft-10-30",
+      "symbol": "MSFT",
+      "fast": 10,
+      "slow": 30,
+      "qty": 1
+    },
+    {
+      "id": "eurusd-10-30",
+      "symbol": "EURUSD",
+      "instrument": "eurusd",
+      "fast": 10,
+      "slow": 30,
+      "qty": 1000.0,
+      "cash": 10000.0,
+      "slippage_bps": 5,
+      "commission": 0.0,
+      "spread_bps": 1.5
+    },
+    {
+      "id": "xauusd-10-30",
+      "symbol": "XAUUSD",
+      "instrument": "xauusd",
+      "fast": 10,
+      "slow": 30,
+      "qty": 1.0,
+      "cash": 10000.0,
+      "slippage_bps": 5,
+      "commission": 0.0,
+      "spread_bps": 3
+    },
+    {
+      "id": "xagusd-10-30",
+      "symbol": "XAGUSD",
+      "instrument": "xagusd",
+      "fast": 10,
+      "slow": 30,
+      "qty": 30.0,
+      "cash": 10000.0,
+      "slippage_bps": 5,
+      "commission": 0.0,
+      "spread_bps": 5
+    }
+  ]
+}

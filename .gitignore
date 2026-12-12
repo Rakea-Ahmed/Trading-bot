@@ -1,0 +1,10 @@
+.env
+sim/
+trader/state/
+.playwright-mcp/
+__pycache__/
+.pytest_cache/
+runs/
+*.png
+*.corrupt
+trader-skill/
